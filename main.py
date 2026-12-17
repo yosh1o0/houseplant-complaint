@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "It's been a week without water and I'm starting to think you love the cactus more than me."
+LINE = "Day 7 without water: I've updated my will, the cactus gets everything, and honestly, he's been waiting for this."
 
 
 def main() -> None:
